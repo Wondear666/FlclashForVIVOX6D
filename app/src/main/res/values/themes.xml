@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FlClashX6D" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/m3e_primary</item>
+        <item name="colorOnPrimary">@color/m3e_on_primary</item>
+        <item name="colorPrimaryContainer">@color/m3e_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/m3e_on_primary_container</item>
+        <item name="colorSecondary">@color/m3e_secondary</item>
+        <item name="colorSecondaryContainer">@color/m3e_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/m3e_on_secondary_container</item>
+        <item name="android:colorBackground">@color/m3e_surface</item>
+        <item name="colorSurface">@color/m3e_surface_card</item>
+        <item name="colorSurfaceVariant">@color/m3e_surface_variant</item>
+        <item name="colorOnSurface">@color/m3e_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/m3e_on_surface_variant</item>
+        <item name="colorOutline">@color/m3e_outline</item>
+        <item name="colorError">@color/m3e_error</item>
+        <item name="android:statusBarColor">@color/m3e_primary_dark</item>
+        <item name="android:navigationBarColor">@color/m3e_surface_card</item>
+    </style>
+</resources>

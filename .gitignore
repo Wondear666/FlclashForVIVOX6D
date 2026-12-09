@@ -1,0 +1,14 @@
+.gradle/
+build/
+app/build/
+build-core-tools/
+local.properties
+*.iml
+.idea/
+*.apk
+*.aab
+*.keystore
+*.jks
+app/src/main/jniLibs/
+app/libs/core-classes.jar
+app/src/main/assets/geo/

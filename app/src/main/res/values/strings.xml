@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FlClash X6D</string>
+    <string name="nav_dashboard">仪表盘</string>
+    <string name="nav_proxies">代理</string>
+    <string name="nav_profiles">订阅</string>
+    <string name="nav_settings">设置</string>
+    <string name="access_control_title">分应用代理</string>
+    <string name="logs_title">内核日志</string>
+</resources>

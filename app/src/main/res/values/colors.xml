@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- M3E Expressive Emerald Palette (tuned for crisp rendering on Android 5.1) -->
+    <color name="m3e_primary">#146C43</color>
+    <color name="m3e_primary_dark">#0E5132</color>
+    <color name="m3e_on_primary">#FFFFFF</color>
+    <color name="m3e_primary_container">#BCEFD0</color>
+    <color name="m3e_on_primary_container">#002111</color>
+
+    <color name="m3e_secondary">#4C6356</color>
+    <color name="m3e_secondary_container">#CEE9D7</color>
+    <color name="m3e_on_secondary_container">#092015</color>
+
+    <color name="m3e_surface">#F3F7F4</color>
+    <color name="m3e_surface_card">#FFFFFF</color>
+    <color name="m3e_surface_variant">#E4ECE6</color>
+    <color name="m3e_outline">#C8D5CC</color>
+
+    <color name="m3e_on_surface">#161D19</color>
+    <color name="m3e_on_surface_variant">#4E5E54</color>
+
+    <color name="m3e_error">#BA1A1A</color>
+    <color name="m3e_error_container">#FFDAD6</color>
+
+    <!-- Delay & Status semantic colors -->
+    <color name="status_connected">#146C43</color>
+    <color name="status_disconnected">#526058</color>
+    <color name="delay_good">#15803D</color>
+    <color name="delay_medium">#D97706</color>
+    <color name="delay_bad">#DC2626</color>
+</resources>
