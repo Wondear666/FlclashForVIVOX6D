@@ -19,6 +19,12 @@
 3. 将 `GEOIP.metadb` 与 `GEOSITE.dat` 复制到 `app/src/main/assets/geo/geoip.metadb` 和 `geosite.dat`。
 4. 执行 `gradle assembleRelease` 生成 Release APK。
 
-## 致谢
-- [concord-net/FlClash](https://github.com/concord-net/FlClash)
-- [MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo)
+## 致谢与上游项目
+- [chen08209/FlClash](https://github.com/chen08209/FlClash)（GPL-3.0）
+- [concord-net/FlClash](https://github.com/concord-net/FlClash)（GPL-3.0）
+- [MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo)（GPL-3.0）
+
+## 开源协议与声明
+- 本项目基于并打包分发了遵守 **GNU General Public License v3.0 (GPL-3.0)** 的 `FlClash` / `MetaCubeX/mihomo` 核心，因此本项目源码及 Release 二进制安装包均遵循 **GPL-3.0** 协议开源，详见 [LICENSE](LICENSE)。
+- 本项目为面向老旧设备（Android 5.1 / vivo X6D）的非官方独立适配版本，与上游 FlClash / MetaCubeX 官方团队无隶属关系。
+- Release 中分发的 `libclash.so` 对应上游 `concord-net/FlClash` (`v0.9.5`) 与 `MetaCubeX/mihomo` (`v1.19.34`) 源码，可按上方「构建说明」完整复现构建。
